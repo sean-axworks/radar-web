@@ -1,5 +1,77 @@
 [
   {
+    "id": "k-startup-179888",
+    "title": "2026 AI 솔루션 세미나 - AI 트랜스포메이션 전략",
+    "agency": "(주)오픈놀",
+    "category": "인력양성",
+    "deadline": "2026-12-17T17:00:00+09:00",
+    "budget_text": "무료 세미나 및 1:1 온라인 컨설팅 지원 (지원금 없음)",
+    "max_grant_amount": null,
+    "gov_ratio": null,
+    "cash_ratio": null,
+    "summary_3lines": [
+      "스타트업의 AI 활용 역량 강화를 위해 'AI 트랜스포메이션 전략'을 주제로 한 온라인 세미나를 개최합니다.",
+      "참여 기업 중 희망 기업을 대상으로 AI 기반 서비스 및 업무 프로세스 고도화를 위한 1:1 온라인 기술 컨설팅을 제공합니다.",
+      "서울시 소재 스타트업 및 초기·예비 창업자라면 별도의 제출 서류 없이 12월 17일까지 온라인으로 신청할 수 있습니다."
+    ],
+    "source_url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&id=179888",
+    "created_at": "2026-11-25"
+  },
+  {
+    "id": "k-startup-179930",
+    "title": "충북대학교 『글로벌(G)테크벤처센터(BI) 』 입주기업 모집",
+    "agency": "충북대학교",
+    "category": "사업화지원",
+    "deadline": "2026-12-31T18:00:00+09:00",
+    "budget_text": "보육공간 제공 및 연계지원(호실별 월 보육료 200,000원~559,400원 및 관리비 등 기업 부담)",
+    "max_grant_amount": null,
+    "gov_ratio": null,
+    "cash_ratio": null,
+    "summary_3lines": [
+      "충북대학교 글로벌테크벤처센터에서 기술력과 사업 역량을 보유한 유망 벤처기업 및 신기술 창업자를 대상으로 입주기업을 모집합니다.",
+      "선정 기업에게는 최장 5년간 이용 가능한 독립 입주공간 또는 공용 오피스와 함께 멘토링, 충북대 기업지원사업 연계 혜택을 제공합니다.",
+      "신청은 온라인 접수와 필수 팀장 면담을 거쳐 진행되며 보육료 1년치 선납 및 발전기여금 기탁 등의 입주 조건을 충족해야 합니다."
+    ],
+    "source_url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&id=179930",
+    "created_at": "2026-11-30"
+  },
+  {
+    "id": "k-startup-179934",
+    "title": "[코칭데이] 현직 엔지니어가 직접 검토하는 하드웨어 설계·금형·양산 1:1 무료 상담",
+    "agency": "인탑스 주식회사",
+    "category": "사업화지원",
+    "deadline": "2026-12-20T23:59:00+09:00",
+    "budget_text": "현직 전문가 1:1 코칭 무료 지원 (지원금 없음)",
+    "max_grant_amount": null,
+    "gov_ratio": null,
+    "cash_ratio": null,
+    "summary_3lines": [
+      "인탑스의 페이퍼프로그램에서 하드웨어 스타트업을 대상으로 설계, 금형, 양산 전반에 관한 1:1 무료 코칭데이를 개최합니다.",
+      "선정된 기업은 현직 엔지니어와 함께 CMF 기반 솔루션, 기구 설계 및 금형 제작 병목 해결, 제조 실무 심층 멘토링을 1~2시간 동안 지원받습니다.",
+      "초기 버전 또는 시제품을 보유한 스타트업을 대상으로 서류 심사를 거쳐 최종 선발하며 2027년 1월 이후 대면 또는 비대면으로 코칭이 진행됩니다."
+    ],
+    "source_url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&id=179934",
+    "created_at": "2026-12-01"
+  },
+  {
+    "id": "k-startup-179939",
+    "title": "인천스타트업파크 부스트 스타트업 MWC 2027 참가기업 모집공고",
+    "agency": "인천테크노파크",
+    "category": "해외진출",
+    "deadline": "2026-12-21T16:00:00+09:00",
+    "budget_text": "전시 부스 제공 및 행사참가경비 최대 500만 원 지원",
+    "max_grant_amount": null,
+    "gov_ratio": null,
+    "cash_ratio": null,
+    "summary_3lines": [
+      "MWC 2027 및 4YFN 한국관에 참가할 인천 소재 4차산업 및 바이오융합 분야 스타트업을 모집합니다.",
+      "선정 기업에게는 전시 개별 부스 제공, 행사참가경비 최대 500만 원 지원, IR 피칭 클리닉 등 사전 컨설팅을 제공합니다.",
+      "창업 7년(신산업 10년) 이내 인천 기업 대상이며 출장자 중 1인 이상의 영어 능통자가 필수로 요구됩니다."
+    ],
+    "source_url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&id=179939",
+    "created_at": "2026-12-01"
+  },
+  {
     "id": "k-startup-179902",
     "title": "앤틀러코리아 인셉션 프로그램 9기 모집",
     "agency": "앤틀러코리아",
