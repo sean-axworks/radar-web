@@ -1,5 +1,59 @@
 [
   {
+    "id": "koneps-r26bk01880076",
+    "title": "2027년 주민등록시스템 운영 및 유지관리",
+    "agency": "한국지역정보개발원",
+    "category": "용역·정보화",
+    "deadline": "2026-12-15T10:00:00+09:00",
+    "budget_text": "배정예산 4,590,746,860원",
+    "max_grant_amount": 4148392727,
+    "gov_ratio": 1,
+    "cash_ratio": 0,
+    "summary_3lines": [
+      "2027년 주민등록시스템 운영 및 유지관리",
+      "소프트웨어사업자(컴퓨터관련서비스사업, 업종코드 1468) 등록 업체",
+      "공고문 확인 필요"
+    ],
+    "source_url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880076&bidPbancOrd=000",
+    "created_at": "2026-12-04T15:22:50+09:00"
+  },
+  {
+    "id": "koneps-r26bk01876012",
+    "title": "데이터 플랫폼 구축 사업",
+    "agency": "한국교직원공제회",
+    "category": "용역·정보화",
+    "deadline": "2026-12-18T10:00:00+09:00",
+    "budget_text": "배정예산 18,493,200,000원",
+    "max_grant_amount": 16812000000,
+    "gov_ratio": 1,
+    "cash_ratio": 0,
+    "summary_3lines": [
+      "데이터 플랫폼 구축 사업",
+      "정보통신공사업(0036) 및 소프트웨어사업자(컴퓨터관련서비스사업)(1468) 등록 필요(선택/동시 충족 여부 등 상세 자격은 공고문 확인 필요), 공동수급 불허",
+      "공고문 확인 필요"
+    ],
+    "source_url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01876012&bidPbancOrd=000",
+    "created_at": "2026-12-04T09:49:43+09:00"
+  },
+  {
+    "id": "koneps-r26bk01880210",
+    "title": "2027년 지역클라우드센터 정보자원 통합 유지관리",
+    "agency": "한국지역정보개발원",
+    "category": "용역·정보화",
+    "deadline": "2026-12-15T10:00:00+09:00",
+    "budget_text": "배정예산 21,332,277,679원",
+    "max_grant_amount": 19299199063,
+    "gov_ratio": 1,
+    "cash_ratio": 0,
+    "summary_3lines": [
+      "2027년 지역클라우드센터 정보자원 통합 유지관리 과업 수행",
+      "정보통신공사업(0036) 및 소프트웨어사업자(컴퓨터관련서비스사업, 1468) 등록 필요(세부 동시충족/선택 여부는 공고문 확인 필요)",
+      "공고문 확인 필요"
+    ],
+    "source_url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880210&bidPbancOrd=000",
+    "created_at": "2026-12-04T15:23:12+09:00"
+  },
+  {
     "id": "koneps-r26bk01875603",
     "title": "27~28년 중소기업기술정보진흥원 정보시스템 통합운영·유지보수",
     "agency": "중소기업기술정보진흥원",
