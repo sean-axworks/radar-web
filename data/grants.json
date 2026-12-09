@@ -1,5 +1,59 @@
 [
   {
+    "id": "k-startup-179965",
+    "title": "2026 서울그린바이오허브(구.서울먹거리창업센터) 19차 입주기업 신규 모집",
+    "agency": "(주)오픈놀",
+    "category": "사업화지원",
+    "deadline": "2026-12-21T14:00:00+09:00",
+    "budget_text": "입주공간 및 부대시설 제공(월 이용료 19,600원), 보육 프로그램 지원",
+    "max_grant_amount": null,
+    "gov_ratio": null,
+    "cash_ratio": null,
+    "summary_3lines": [
+      "농식품 및 그린바이오 분야 혁신 역량을 갖춘 예비창업자 및 7년 미만 창업기업을 대상으로 최대 15개 입주사를 모집합니다.",
+      "선정 기업에게는 서울 강동구 소재의 공용 사무공간과 오픈키친, 식품 R&D Lab 등의 인프라가 최대 4년간 저렴한 비용으로 제공됩니다.",
+      "입주 기간 동안 전문가 멘토링, 판로개척(라이브커머스, 전시회 등), 투자유치 스케일업 등 보육 프로그램을 종합적으로 지원합니다."
+    ],
+    "source_url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&id=179965",
+    "created_at": "2026-12-06"
+  },
+  {
+    "id": "k-startup-179969",
+    "title": "2027년 서울창업성장센터 운영사업 입주기업 모집 공고",
+    "agency": "키스트이노베이션",
+    "category": "사업화지원",
+    "deadline": "2026-12-31T18:00:00+09:00",
+    "budget_text": "독립형 사무공간(임대료 면제, 최대 4년 지원) 및 액셀러레이팅/스케일업 프로그램 연계 지원",
+    "max_grant_amount": null,
+    "gov_ratio": null,
+    "cash_ratio": null,
+    "summary_3lines": [
+      "키스트이노베이션에서 우수한 기술력을 보유한 7년 미만 스타트업을 대상으로 2027년 서울창업성장센터 입주기업을 모집합니다.",
+      "선정된 기업은 최대 4년간 독립형 사무공간(임대료 면제)을 이용할 수 있으며 기술지원, 액셀러레이팅, 글로벌 진출 프로그램을 지원받습니다.",
+      "공공연구기관 및 대학의 연구원·교수 창업 기업이나 기술이전 기업은 우대되며 2026년 12월 31일까지 온라인으로 접수합니다."
+    ],
+    "source_url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&id=179969",
+    "created_at": "2026-12-08"
+  },
+  {
+    "id": "k-startup-179975",
+    "title": "2026년 모두의 창업 재도전 프로그램 2회차 \"Startup Re– AI로 다시 만드는 창업 아이디어\" 참여자 모집",
+    "agency": "재단법인 관악중소벤처진흥원",
+    "category": "인력양성",
+    "deadline": "2026-12-13T23:59:00+09:00",
+    "budget_text": "클로드(Claude) 1개월 이용권 및 무료 교육·멘토링 지원",
+    "max_grant_amount": null,
+    "gov_ratio": null,
+    "cash_ratio": null,
+    "summary_3lines": [
+      "관악중소벤처진흥원에서 기존 심사 미선정자 및 창업 희망자를 대상으로 생성형 AI 실습 및 1:1 멘토링을 제공하는 재도전 프로그램을 운영합니다.",
+      "참여자에게는 창업 이해 및 생성형 AI 활용 실무 교육, 분야별 전문가 맞춤형 멘토링과 함께 클로드 1개월 이용권 등의 혜택을 지원합니다.",
+      "선착순 모집으로 진행되며 참가 희망자는 2026년 12월 13일까지 구글폼을 통해 신청서와 함께 접수해야 합니다."
+    ],
+    "source_url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&id=179975",
+    "created_at": "2026-12-08"
+  },
+  {
     "id": "k-startup-179971",
     "title": "[숭실대학교 캠퍼스타운] 프로그래밍 머슬캠프: 인공지능과 데이터 활용과정 참여자 모집",
     "agency": "숭실대학교산학협력단",
