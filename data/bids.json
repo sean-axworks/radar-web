@@ -1,5 +1,59 @@
 [
   {
+    "id": "koneps-r26bk01893587",
+    "title": "천리안위성 5호 지상 송수신시스템 개발 용역(재공고)",
+    "agency": "한국항공우주연구원",
+    "category": "용역·정보화",
+    "deadline": "2026-12-22T10:00:00+09:00",
+    "budget_text": "배정예산 9,408,000,000원",
+    "max_grant_amount": 8552727273,
+    "gov_ratio": 1,
+    "cash_ratio": 0,
+    "summary_3lines": [
+      "천리안위성 5호 지상 송수신시스템 개발 용역",
+      "정보통신공사업(업종코드 0036) 등록 업체 (공동수급 불허)",
+      "공고문 확인 필요"
+    ],
+    "source_url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01893587&bidPbancOrd=000",
+    "created_at": "2026-12-09T20:21:14+09:00"
+  },
+  {
+    "id": "koneps-r26bk01890871",
+    "title": "2026년 빅데이터 활용체계 고도화 사업",
+    "agency": "국민건강보험공단",
+    "category": "용역·정보화",
+    "deadline": "2026-12-16T11:00:00+09:00",
+    "budget_text": "배정예산 9,553,536,760원",
+    "max_grant_amount": 8636323636,
+    "gov_ratio": 1,
+    "cash_ratio": 0,
+    "summary_3lines": [
+      "2026년 빅데이터 활용체계 고도화 사업",
+      "정보통신공사업(0036) 및 소프트웨어사업자(컴퓨터관련서비스사업)(1468) 등록 필요(세부 충족 요건은 공고문 확인 필요), 공동수급 불허",
+      "공고문 확인 필요"
+    ],
+    "source_url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01890871&bidPbancOrd=000",
+    "created_at": "2026-12-09T13:02:29+09:00"
+  },
+  {
+    "id": "koneps-r26bk01888142",
+    "title": "상용SW 제3자단가(유지관리)(Argos MDM V3.0_(주)디케이아이테크놀로지)",
+    "agency": "각 수요기관",
+    "category": "용역·정보화",
+    "deadline": "2026-12-11T12:00:00+09:00",
+    "budget_text": "배정예산 13,310,000,000원",
+    "max_grant_amount": 12100000000,
+    "gov_ratio": 1,
+    "cash_ratio": 0,
+    "summary_3lines": [
+      "상용SW(Argos MDM V3.0) 제3자단가 유지관리 용역",
+      "공고문 확인 필요",
+      "공고문 확인 필요"
+    ],
+    "source_url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01888142&bidPbancOrd=000",
+    "created_at": "2026-12-09T14:11:31+09:00"
+  },
+  {
     "id": "koneps-r26bk01886176",
     "title": "AI 디지털 교수학습 기반 공통모듈 개발(응용SW)",
     "agency": "한국교육학술정보원",
