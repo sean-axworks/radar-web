@@ -1,5 +1,59 @@
 [
   {
+    "id": "koneps-r26bk01894146",
+    "title": "LOFA AI 2단계 구축",
+    "agency": "한국지방재정공제회",
+    "category": "용역·정보화",
+    "deadline": "2027-01-12T10:00:00+09:00",
+    "budget_text": "배정예산 1,711,270,000원",
+    "max_grant_amount": 1545454545,
+    "gov_ratio": 1,
+    "cash_ratio": 0,
+    "summary_3lines": [
+      "한국지방재정공제회 LOFA AI 2단계 구축 사업",
+      "소프트웨어사업자(컴퓨터관련서비스사업) 및 정보통신공사업 등록업체 (세부 충족 요건 공고문 확인 필요)",
+      "공고문 확인 필요"
+    ],
+    "source_url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01894146&bidPbancOrd=000",
+    "created_at": "2026-12-10T14:46:07+09:00"
+  },
+  {
+    "id": "koneps-r26bk01890479",
+    "title": "환자안전 보고학습시스템 운영 유지보수 사업",
+    "agency": "의료기관평가인증원",
+    "category": "용역·정보화",
+    "deadline": "2027-01-06T11:00:00+09:00",
+    "budget_text": "배정예산 1,974,000,000원",
+    "max_grant_amount": 1794545455,
+    "gov_ratio": 1,
+    "cash_ratio": 0,
+    "summary_3lines": [
+      "환자안전 보고학습시스템 운영 유지보수",
+      "소프트웨어사업자(컴퓨터관련서비스사업) 및 정보통신공사업 등록 필요(동일 그룹 내 선택/동시 충족 관계는 공고문 확인 필요), 공동수급 불허",
+      "공고문 확인 필요"
+    ],
+    "source_url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01890479&bidPbancOrd=000",
+    "created_at": "2026-12-10T13:33:46+09:00"
+  },
+  {
+    "id": "koneps-r26bk01895080",
+    "title": "2027~2028년 충남교육정보시스템 통합 유지관리",
+    "agency": "충청남도교육청 충청남도교육청교육과정평가정보원",
+    "category": "용역·정보화",
+    "deadline": "2026-12-14T11:00:00+09:00",
+    "budget_text": "배정예산 3,369,140,980원",
+    "max_grant_amount": 3043674836,
+    "gov_ratio": 1,
+    "cash_ratio": 0,
+    "summary_3lines": [
+      "2027~2028년 충남교육정보시스템 통합 유지관리",
+      "정보통신공사업(0036) 및 소프트웨어사업자(컴퓨터관련서비스사업, 1468) 등록 필요 (상세 충족 관계는 공고문 확인 필요)",
+      "공고문 확인 필요"
+    ],
+    "source_url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01895080&bidPbancOrd=000",
+    "created_at": "2026-12-10T16:00:43+09:00"
+  },
+  {
     "id": "koneps-r26bk01893587",
     "title": "천리안위성 5호 지상 송수신시스템 개발 용역(재공고)",
     "agency": "한국항공우주연구원",
