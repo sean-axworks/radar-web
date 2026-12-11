@@ -1,5 +1,41 @@
 [
   {
+    "id": "k-startup-179979",
+    "title": "2026 디캠프 배치 10기 모집 공고",
+    "agency": "재단법인 은행권청년창업재단",
+    "category": "사업화지원",
+    "deadline": "2027-01-05T23:59:00+09:00",
+    "budget_text": "기업당 최대 20억 원 직접투자 검토(후속투자 포함)",
+    "max_grant_amount": 2000000000,
+    "gov_ratio": null,
+    "cash_ratio": null,
+    "summary_3lines": [
+      "은행권청년창업재단에서 본격적인 스케일업을 준비하는 전 분야 스타트업을 대상으로 디캠프 배치 10기를 모집합니다.",
+      "선발 기업에는 12개월간의 맞춤형 멘토링과 코칭, 최대 20억 원 규모의 직접투자 검토, 사무공간 및 클라우드 크레딧 등을 제공합니다.",
+      "지원 자격은 투자 이력이 없거나 기업가치 300억 원 미만인 스타트업으로 2027년 1월 5일까지 온라인 접수를 받습니다."
+    ],
+    "source_url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&id=179979",
+    "created_at": "2026-12-09"
+  },
+  {
+    "id": "k-startup-179985",
+    "title": "국민대학교 AX-Startup 부트캠프 3기 참가자 모집(AI 실무교육)",
+    "agency": "국민대학교 글로벌창업대학원",
+    "category": "인력양성",
+    "deadline": "2027-01-05T23:59:00+09:00",
+    "budget_text": "교육비 전액 무료 (완주장학금 최대 20만원, 인턴십 매칭 시 월 80만원, 취·창업 확정 축하금 100만원 등 지원)",
+    "max_grant_amount": null,
+    "gov_ratio": null,
+    "cash_ratio": null,
+    "summary_3lines": [
+      "스타트업 및 벤처 생태계의 AI 전환(AX) 실무 인재를 양성하기 위한 전액 무료 국비지원 실무 교육 프로그램입니다.",
+      "선착순 50명을 선발하며 Claude Code 활용 MVP 제작, 서비스 기획, 마케팅, 창업 등 수준별 맞춤형 트랙 교육을 제공합니다.",
+      "완주 장학금 최대 20만 원, TIPS 기업 인턴십 매칭 지원(월 80만 원), 취·창업 성공 축하금 100만 원 및 Claude 유료 구독권 등의 혜택을 지원합니다."
+    ],
+    "source_url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&id=179985",
+    "created_at": "2026-12-10"
+  },
+  {
     "id": "k-startup-179965",
     "title": "2026 서울그린바이오허브(구.서울먹거리창업센터) 19차 입주기업 신규 모집",
     "agency": "(주)오픈놀",
