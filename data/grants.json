@@ -1,5 +1,41 @@
 [
   {
+    "id": "k-startup-179910",
+    "title": "동국대학교 창업보육센터(서울) 신규 입주기업 모집 공고",
+    "agency": "동국대학교창업기술본부",
+    "category": "사업화지원",
+    "deadline": "2026-12-29T11:00:00+09:00",
+    "budget_text": "보육실 5실 입주 및 맞춤형 보육·산학협력 프로그램 지원 (임대료 및 관리비 자부담)",
+    "max_grant_amount": null,
+    "gov_ratio": null,
+    "cash_ratio": null,
+    "summary_3lines": [
+      "동국대학교 충무로관 내 창업보육센터 입주기업 5개사를 모집합니다.",
+      "선정 기업에게는 최대 3년간의 보육 공간 제공과 함께 멘토링, 투자 연계, 산학협력 및 정부 R&D 추천 등이 지원됩니다.",
+      "플랫폼 및 AI 분야의 예비창업자 및 7년 이내 초기 창업기업을 대상으로 2026년 12월 29일까지 이메일로 접수받습니다."
+    ],
+    "source_url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&id=179910",
+    "created_at": "2026-11-27"
+  },
+  {
+    "id": "k-startup-179976",
+    "title": "(상시) 한전KDN 서울본부 창업지원공간 'KDN 이음밸리' 입주기업 모집",
+    "agency": "한전KDN(주)",
+    "category": "사업화지원",
+    "deadline": "2026-12-31T18:00:00+09:00",
+    "budget_text": "독립 사무공간 제공 및 월 임대료 무상 지원(창업·벤처기업 기준, 최대 4년 입주)",
+    "max_grant_amount": null,
+    "gov_ratio": null,
+    "cash_ratio": null,
+    "summary_3lines": [
+      "한전KDN 서울본부 내 창업지원공간인 'KDN 이음밸리'에서 입주할 7개사 내외의 창업·벤처기업 및 사회적기업을 모집합니다.",
+      "선정된 창업 및 벤처기업에게는 월 임대료 무상 지원과 함께 최대 4년간 독립 사무공간 및 사무 집기류를 제공합니다.",
+      "한전KDN의 동반성장 지원사업 우선 참여 기회 및 ESG 인증 취득 지원 등의 혜택도 함께 연계됩니다."
+    ],
+    "source_url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&id=179976",
+    "created_at": "2026-12-09"
+  },
+  {
     "id": "k-startup-179972",
     "title": "서대문청년창업센터 기업입주공간 2027년 상반기 입주기업 모집 공고",
     "agency": "서대문구청 청년정책과",
