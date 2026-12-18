@@ -1,5 +1,59 @@
 [
   {
+    "id": "koneps-r26bk01910508",
+    "title": "2027년 정보시스템 통합 유지관리 및 운영",
+    "agency": "한국환경산업기술원",
+    "category": "용역·정보화",
+    "deadline": "2027-01-13T10:00:00+09:00",
+    "budget_text": "배정예산 3,376,848,182원",
+    "max_grant_amount": 3052383275,
+    "gov_ratio": 1,
+    "cash_ratio": 0,
+    "summary_3lines": [
+      "2027년 정보시스템 통합 유지관리 및 운영",
+      "소프트웨어사업자(컴퓨터관련서비스사업, 1468) 등록 업체 및 (전자)공동이행 가능",
+      "공고문 확인 필요"
+    ],
+    "source_url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01910508&bidPbancOrd=000",
+    "created_at": "2026-12-18T14:15:21+09:00"
+  },
+  {
+    "id": "koneps-r26bk01907324",
+    "title": "상병수당 본사업 시행을 위한 정보시스템 재구축 사업",
+    "agency": "국민건강보험공단",
+    "category": "용역·정보화",
+    "deadline": "2026-12-29T10:00:00+09:00",
+    "budget_text": "배정예산 4,228,761,620원",
+    "max_grant_amount": 3821043636,
+    "gov_ratio": 1,
+    "cash_ratio": 0,
+    "summary_3lines": [
+      "상병수당 본사업 시행을 위한 정보시스템 재구축 사업",
+      "소프트웨어사업자(컴퓨터관련서비스사업, 업종코드 1468) 등록 업체",
+      "공고문 확인 필요"
+    ],
+    "source_url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01907324&bidPbancOrd=000",
+    "created_at": "2026-12-18T11:37:00+09:00"
+  },
+  {
+    "id": "koneps-r26bk01912571",
+    "title": "디지털서비스_메가존클라우드_메가존 NHN G-Cloud 서비스",
+    "agency": "각 수요기관",
+    "category": "용역·정보화",
+    "deadline": "2026-12-21T14:00:00+09:00",
+    "budget_text": "배정예산 10,000,000,000원",
+    "max_grant_amount": 9090909091,
+    "gov_ratio": 1,
+    "cash_ratio": 0,
+    "summary_3lines": [
+      "메가존 NHN G-Cloud 디지털서비스 제공 및 계약 체결",
+      "공고문 확인 필요",
+      "공고문 확인 필요"
+    ],
+    "source_url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01912571&bidPbancOrd=000",
+    "created_at": "2026-12-18T10:02:27+09:00"
+  },
+  {
     "id": "koneps-r26bk01910604",
     "title": "[수의시담] EBS 웹 서비스 인코딩 및 미디어통합관리시스템 유지보수 사업",
     "agency": "한국교육방송공사",
